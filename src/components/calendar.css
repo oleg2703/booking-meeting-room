@@ -1,0 +1,64 @@
+/* src/components/calendar.css */
+.rbc-calendar {
+  font-family: var(--font-body), sans-serif;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rbc-toolbar {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.rbc-toolbar button {
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.85rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+}
+
+.rbc-toolbar button.rbc-active {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+
+.rbc-header {
+  padding: 0.6rem 0.4rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.rbc-time-slot {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  color: var(--color-ink-soft);
+}
+
+.rbc-today {
+  background-color: color-mix(in srgb, var(--color-today) 6%, var(--color-surface));
+}
+
+.rbc-current-time-indicator {
+  background-color: var(--color-today);
+  height: 2px;
+}
+
+.rbc-event {
+  border: none;
+  border-radius: 4px;
+  padding: 0;
+  box-shadow: none;
+}
+
+.rbc-event-label {
+  display: none;
+}
